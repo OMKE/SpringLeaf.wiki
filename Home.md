@@ -1,4 +1,4 @@
-# SpringLeaf
+# Spring Leaf
 🍃 Easy to use Spring Boot CLI 🍃
 ### Overview
 SpringLeaf CLI creates, manages, builds and test your SpringBoot Applications
